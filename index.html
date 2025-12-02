@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiel & Jayxen's Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: #667eea;
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .member {
+            margin-bottom: 60px;
+        }
+
+        .profile {
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+            margin-bottom: 30px;
+        }
+
+        .profile img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            flex-shrink: 0;
+            background: #e0e0e0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 12px;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .profile-info h2 {
+            color: #764ba2;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+
+        .profile-info p {
+            margin-bottom: 15px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .profile-info h3 {
+            color: #667eea;
+            margin: 20px 0 10px 0;
+        }
+
+        h2 {
+            color: #667eea;
+            margin-top: 30px;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-left: 20px;
+        }
+
+        ul li {
+            margin-bottom: 12px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        ul li strong {
+            color: #764ba2;
+        }
+
+        .member-divider {
+            border: 1px solid #ddd;
+            margin: 50px 0;
+        }
+
+        /* Projects Section Styles */
+        .projects-section {
+            margin-top: 60px;
+        }
+
+        .projects-section h1 {
+            margin-bottom: 40px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 20px;
+        }
+
+        .project-link {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            transition: all 0.3s ease;
+        }
+
+        .project-link:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-link:hover .project {
+            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.3);
+            border-left-color: #764ba2;
+        }
+
+        .project {
+            background: #f9f9f9;
+            border-left: 5px solid #667eea;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .project-header h2 {
+            margin: 0;
+            color: #764ba2;
+        }
+
+        .project-type {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: bold;
+        }
+
+        .project-description {
+            font-size: 1.1em;
+            color: #555;
+            margin-bottom: 25px;
+            line-height: 1.8;
+            font-style: italic;
+            border-bottom: 1px solid #e0e0e0;
+            padding-bottom: 20px;
+        }
+
+        .project-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 25px 0;
+        }
+
+        .detail-item {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .detail-item h3 {
+            color: #667eea;
+            margin-bottom: 12px;
+            font-size: 1.2em;
+        }
+
+        .detail-item p {
+            color: #555;
+            margin-bottom: 15px;
+            line-height: 1.7;
+        }
+
+        .detail-item ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .detail-item ul li {
+            margin-bottom: 10px;
+            color: #555;
+        }
+
+        .detail-item ul li strong {
+            color: #764ba2;
+        }
+
+        .project-status {
+            background: #e8f4f8;
+            padding: 15px 20px;
+            border-radius: 8px;
+            color: #333;
+            font-size: 1.05em;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .profile {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .profile img {
+                width: 120px;
+                height: 120px;
+            }
+
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 1.8em;
+                margin-bottom: 30px;
+            }
+
+            h2 {
+                font-size: 1.3em;
+            }
+
+            .project-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .project-details {
+                grid-template-columns: 1fr;
+            }
+
+            .project {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Portfolio</h1>
+        
+        <div class="member">
+            <div class="profile">
+                <img src="main_project/main_app/static/images/Quiel.jpg.jpeg" alt="Quiel Elsen T. Bernardo" />
+                <div class="profile-info">
+                    <h2>Quiel Elsen T. Bernardo</h2>
+                    <p>Quiel is a passionate backend developer with a strong focus on writing clean, efficient, and scalable code. He has experience building small to medium-sized applications using modern tools and frameworks.</p>
+                    <h3>About Quiel's Skills</h3>
+                    <p>Quiel's skills center on backend logic and problem-solving. He excels in Python for backend development, Java for object-oriented programming, and Django for building powerful web applications quickly and efficiently.</p>
+                </div>
+            </div>
+            <h2>Quiel's Skills</h2>
+            <ul>
+                <li><strong>Python</strong> – Great at writing scripts, automating tasks, and building backend APIs.</li>
+                <li><strong>Java</strong> – Skilled in building structured, object-oriented applications.</li>
+                <li><strong>Django</strong> – Experienced in building dynamic and database-driven web apps.</li>
+            </ul>
+        </div>
+
+        <div class="member-divider"></div>
+
+        <div class="member">
+            <div class="profile">
+                <img src="main_project/main_app/static/images/jayxen,jpg.jpg" alt="Jayxen Lloyd D. Monteza" />
+                <div class="profile-info">
+                    <h2>Jayxen Lloyd D. Monteza</h2>
+                    <p>Jayxen is a creative frontend developer who loves designing visually appealing and user-friendly interfaces. She focuses on clean layouts, interactive elements, and smooth user experiences.</p>
+                    <h3>About Jayxen's Skills</h3>
+                    <p>Jayxen specializes in frontend technologies. She uses HTML and CSS to structure and style pages, JavaScript for interactivity, and React for creating fast, modern user interfaces.</p>
+                </div>
+            </div>
+            <h2>Jayxen's Skills</h2>
+            <ul>
+                <li><strong>HTML & CSS</strong> – Can create clean, modern, and responsive layouts.</li>
+                <li><strong>JavaScript</strong> – Adds interactivity and dynamic features to websites.</li>
+                <li><strong>React</strong> – Builds reusable components and dynamic user interfaces.</li>
+            </ul>
+        </div>
+
+        <div class="member-divider"></div>
+
+        <div class="projects-section">
+            <h1>Our First Project: Portfolio Website</h1>
+            <a href="#projects" class="project-link">
+                <div class="project">
+                    <div class="project-header">
+                        <h2>Quiel & Jayxen's Portfolio</h2>
+                        <span class="project-type">HTML, CSS, Django</span>
+                    </div>
+                    <p class="project-description">
+                        This is our first HTML project! We built this portfolio website to showcase our skills and learn web development. 
+                        The project demonstrates our ability to create responsive, professional-looking websites using HTML, CSS, and Django.
+                    </p>
+                <div class="project-details">
+                    <div class="detail-item">
+                        <h3>Objective</h3>
+                        <p>Create a portfolio that displays our professional profiles, skills, and work experience. This website serves as both a learning project and a professional showcase.</p>
+                    </div>
+                    <div class="detail-item">
+                        <h3>Technologies Used</h3>
+                        <ul>
+                            <li>HTML5 – Semantic markup for content structure</li>
+                            <li>CSS3 – Modern styling with gradients and responsive design</li>
+                            <li>Django – Backend framework for template rendering</li>
+                            <li>Python – Server-side logic</li>
+                        </ul>
+                    </div>
+                    <div class="detail-item">
+                        <h3>Key Features</h3>
+                        <ul>
+                            <li>Responsive design that works on desktop, tablet, and mobile</li>
+                            <li>Professional gradient background and modern aesthetics</li>
+                            <li>Dual platform support (Django development server and GitHub Pages)</li>
+                            <li>Clean, organized code structure</li>
+                            <li>Easy to maintain and extend</li>
+                        </ul>
+                    </div>
+                    <div class="detail-item">
+                        <h3>What We Learned</h3>
+                        <ul>
+                            <li>HTML semantic structure and best practices</li>
+                            <li>CSS styling and responsive design principles</li>
+                            <li>Django template system and static file handling</li>
+                            <li>Web deployment on both local servers and GitHub Pages</li>
+                            <li>Importance of accessibility and user experience</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="project-status"><strong>Status:</strong> Complete and deployed</p>
+            </div>
+            </a>
+        </div>
+    </div>
+</body>
+</html>

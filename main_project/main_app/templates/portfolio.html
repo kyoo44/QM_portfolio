@@ -1,0 +1,108 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiel & Jayxen's Portfolio</title>
+    <link rel="stylesheet" href="{% static 'styles.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h1>Quiel & Jxen Portfolio</h1>
+        
+        <div class="member">
+            <div class="profile">
+                <img src="{% static 'images/Quiel.jpg.jpeg' %}" alt="Quiel Elsen T. Bernardo" />
+                <div class="profile-info">
+                    <h2>Quiel Elsen T. Bernardo</h2>
+                    <p>Quiel is a passionate backend developer with a strong focus on writing clean, efficient, and scalable code. He has experience building small to medium-sized applications using modern tools and frameworks.</p>
+                    <h3>About Quiel's Skills</h3>
+                    <p>Quiel skills center on backend logic and problem-solving. He excels in Python for backend development, Java for object-oriented programming, and Django for building powerful web applications quickly and efficiently.</p>
+                </div>
+            </div>
+            <h2>Quiel's Skills</h2>
+            <ul>
+                <li><strong>HTML & CSS</strong> – Can create clean, modern, and responsive layouts.</li>
+                <li><strong>Python</strong> – Great at writing scripts, automating tasks, and building backend APIs.</li>
+                <li><strong>Java</strong> – Skilled in building structured, object-oriented applications.</li>
+                <li><strong>Django</strong> – Experienced in building dynamic and database-driven web apps.</li>
+            </ul>
+        </div>
+
+        <div class="member-divider"></div>
+
+        <div class="member">
+            <div class="profile">
+                <img src="{% static 'images/jayxen,jpg.jpg' %}" alt="Jayxen Lloyd D. Monteza" />
+                <div class="profile-info">
+                    <h2>Jayxen Lloyd D. Monteza</h2>
+                    <p>Jayxen is a creative frontend developer who loves designing visually appealing and user-friendly interfaces. She focuses on clean layouts, interactive elements, and smooth user experiences.</p>
+                    <h3>About Jayxen's Skills</h3>
+                    <p>Jayxen specializes in frontend technologies. He uses HTML and CSS to structure and style pages, JavaScript for interactivity, and React for creating fast, modern user interfaces.</p>
+                </div>
+            </div>
+            <h2>Jayxen's Skills</h2>
+            <ul>
+                <li><strong>Phyton</strong> – Server-side logic</li>
+                <li><strong>JavaScript</strong> – Adds interactivity and dynamic features to websites.</li>
+                <li><strong>React</strong> – Builds reusable components and dynamic user interfaces.</li>
+            </ul>
+        </div>
+
+        <div class="member-divider"></div>
+
+        <div class="projects-section">
+            <h1>Our First Project: Portfolio Website</h1>
+            <a href="#projects" class="project-link">
+                <div class="project">
+                    <div class="project-header">
+                        <h2>Quiel & Jayxen's Portfolio</h2>
+                        <span class="project-type">HTML, CSS, Django</span>
+                    </div>
+                    <p class="project-description">
+                        This is our first HTML project! We built this portfolio website to showcase our skills and learn web development. 
+                        The project demonstrates our ability to create responsive, professional-looking websites using HTML, CSS, and Django.
+                    </p>
+                <div class="project-details">
+                    <div class="detail-item">
+                        <h3>Objective</h3>
+                        <p>Create a portfolio that displays our professional profiles, skills, and work experience. This website serves as both a learning project and a professional showcase.</p>
+                    </div>
+                    <div class="detail-item">
+                        <h3>Technologies Used</h3>
+                        <ul>
+                            <li>HTML5 – Semantic markup for content structure</li>
+                            <li>CSS3 – Modern styling with gradients and responsive design</li>
+                            <li>Django – Backend framework for template rendering</li>
+                            <li>Python – Server-side logic</li>
+                        </ul>
+                    </div>
+                    <div class="detail-item">
+                        <h3>Key Features</h3>
+                        <ul>
+                            <li>Responsive design that works on desktop, tablet, and mobile</li>
+                            <li>Professional gradient background and modern aesthetics</li>
+                            <li>Dual platform support (Django development server and GitHub Pages)</li>
+                            <li>Clean, organized code structure</li>
+                            <li>Easy to maintain and extend</li>
+                        </ul>
+                    </div>
+                    <div class="detail-item">
+                        <h3>What We Learned</h3>
+                        <ul>
+                            <li>HTML semantic structure and best practices</li>
+                            <li>CSS styling and responsive design principles</li>
+                            <li>Django template system and static file handling</li>
+                            <li>Web deployment on both local servers and GitHub Pages</li>
+                            <li>Importance of accessibility and user experience</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="project-status"><strong>Status:</strong> Complete and deployed</p>
+            </div>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
